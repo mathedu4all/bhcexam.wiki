@@ -27,10 +27,4 @@
 2. 阅读是否有类似的 Issue 正在处理中;
 3. 如果没有，则点击 New Issue，并选择合适的标签.
 
-***
-
-# TO-DO Checklist
-
-* [x] write18 调用外部 wget 下载图片
-* [ ] 支持分栏
 
